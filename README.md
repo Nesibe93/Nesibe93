@@ -48,5 +48,4 @@ I build web applications with **ASP.NET Core** and **C#**, focusing on the backe
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Nesibe93&theme=nightowl&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nesibe93&theme=nightowl&hide_border=true&layout=compact)
+![GitHub Streak](https://streak-stats.demolab.com?user=Nesibe93&theme=nightowl&hide_border=true)
